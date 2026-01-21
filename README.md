@@ -13,7 +13,7 @@
 ├── kibana.yml
 ├── logstash.conf
 ├── logstash.yml
-├── README.yml
+├── README.md
 └── run.py
 ```
 
